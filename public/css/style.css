@@ -1,0 +1,28 @@
+/* Catalogue */
+.tableau-livres {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+.tableau-livres th, .tableau-livres td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+.tableau-livres th { background-color: #30475e; color: white; }
+.tableau-livres tbody tr:nth-child(even) { background-color: #f5f7fa; }
+.tableau-livres tbody tr:hover { background-color: #eaf2f8; }
+.tableau-livres a { color: #1d3557; font-weight: bold; }
+
+/* Fiche détaillée */
+.fiche-livre { max-width: 800px; margin: 30px auto; }
+.carte-livre {
+    background-color: white;
+    padding: 24px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.carte-livre h1 { margin-top: 0; color: #30475e; }
+.carte-livre p { padding: 10px 0; border-bottom: 1px solid #eee; }

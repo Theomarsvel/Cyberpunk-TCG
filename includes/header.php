@@ -18,6 +18,7 @@ error_reporting(E_ALL);
 <head>
     <meta charset="UTF-8">
     <title><?= $nomSite ?></title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <nav>

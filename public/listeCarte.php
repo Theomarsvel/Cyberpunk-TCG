@@ -13,7 +13,7 @@ require __DIR__ . '/../includes/header.php';
 
 <h1><?= $titrePage ?></h1>
 
-<table>
+<table class="tableau-livres">
     <thead>
         <tr>
             <th>Nom</th>
