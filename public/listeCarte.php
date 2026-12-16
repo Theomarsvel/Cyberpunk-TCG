@@ -5,9 +5,6 @@ $titrePage = "Liste des cartes";
 $categories = ["Carte", "Pack d'emarage", "Kit deck"];
 $categories[] = "Booster";
 
-
-$cartes[1]['disponibilite'] = false;
-$cartes[0]['cout'] = "5 edits";
 require_once __DIR__ . '/../src/donnees.php';
 
 
@@ -22,6 +19,7 @@ require __DIR__ . '/../includes/header.php';
             <th>Nom</th>
             <th>Type</th>
             <th>Disponibilité</th>
+            <th>Action</th>
         </tr>
     </thead>
     <tbody>
@@ -30,6 +28,7 @@ require __DIR__ . '/../includes/header.php';
                 <td><?= htmlspecialchars($carte['nom']) ?></td>
                 <td><?= htmlspecialchars($carte['type']) ?></td>
                 <td><?= $carte['disponibilite'] ? 'Disponible' : 'Indisponible' ?></td>
+                <td><a href="detailCarte.php?id=<?= $carte['id'] ?>">Voir le détail</a></td>
             </tr>
         <?php endforeach; ?>
     </tbody>
