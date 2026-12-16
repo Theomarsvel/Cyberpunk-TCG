@@ -14,8 +14,17 @@ if ($id !== false && $id !== null && $id > 0) {
 // La recherche sera ajoutée à l’étape suivante.
 require __DIR__ . '/../includes/header.php';
 ?>
-<main>
-    <h1>Fiche détaillée</h1>
+<main class="fiche-livre">
+    <?php if ($element === null): ?>
+        <p>Élément introuvable.</p>
+    <?php else: ?>
+        <section class="carte-livre">
+            <h1><?= htmlspecialchars($element['nom']) ?></h1>
+            <p>Type : <?= htmlspecialchars($element['type']) ?></p>
+            <p>Disponibilité : <?= $element['disponibilite'] ? 'Disponible' : 'Indisponible' ?></p>
+        </section>
+    <?php endif; ?>
+    <p><a href="listeCarte.php">Retour à la liste</a></p>
 </main>
 
 <?php require __DIR__ . '/../includes/footer.php'; ?>
